@@ -1,6 +1,6 @@
 # k-datafile-fits
 
-K1925 · 天文数据交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1925 · 天文数据交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 FITS 天文数据 HDU 头解析器，校验 SIMPLE=T、合法 BITPIX (8/16/32/-32/-64)、NAXIS 维度与 END 终止卡。
 
@@ -11,7 +11,7 @@ FITS 天文数据 HDU 头解析器，校验 SIMPLE=T、合法 BITPIX (8/16/32/-3
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import datafile_fits;`：
 
 ```sh
-k add kense-labs/k-datafile-fits --version "^0.1.0"
+k add kense-labs/k-datafile-fits --version "^0.1.1"
 k lock
 k audit
 ```

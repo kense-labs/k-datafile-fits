@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `a6613a021497ee5d0b6c139c13c536d8c529eab6`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `519f7edd83254f842929b9f3cbeebe9f2c137cbd`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为FITS 天文数据 HDU 头解析器，校验 SIMPLE=T、合法 BITPIX (8/16/32/-32/-64)、NAXIS 维度与 END 终止卡。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 3 个，为假的有 13 个。
 - 输入边界为SIMPLE 标记、BITPIX 取值、NAXIS 与 END 卡片共 16 组 FITS HDU 验证。
-- 契约文件 SHA-256 为 `1a6813eba39de6dcba1cc1a4ed803a228a3d950ab6748514ae79d91156483c2b`。
+- 契约文件 SHA-256 为 `20f6d2feacb2e7827d48f289351bae35221311bee73b037cd345f22e41209f85`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    if !core::valid_bitpix(bitpix) {` 改为 `    if bitpix == 0 {` 后，第 13 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    if !datafile_fits_core::valid_bitpix(bitpix) {` 改为 `    if bitpix == 0 {` 后，第 13 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 
