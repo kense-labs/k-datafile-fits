@@ -1,4 +1,4 @@
-namespace core;
+namespace datafile_fits_core;
 
 import std;
 

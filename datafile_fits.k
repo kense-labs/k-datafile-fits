@@ -1,7 +1,7 @@
 namespace datafile_fits;
 
 import std;
-import .internal.core;
+import .internal.datafile_fits_core;
 
 struct FitsHdu {
     ok:              bool = false,
@@ -22,7 +22,7 @@ fn read_hdu(is_simple: bool, has_end: bool, bitpix: i64, naxis: i64) -> FitsHdu 
     if !is_simple || !has_end {
         return FitsHdu { ok: false, rc: 1, .. };
     }
-    if !core::valid_bitpix(bitpix) {
+    if !datafile_fits_core::valid_bitpix(bitpix) {
         return FitsHdu { ok: false, rc: 2, .. };
     }
     if naxis < 0 || naxis > 999 {
