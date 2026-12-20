@@ -1,0 +1,8 @@
+{
+  "scope": "FITS 天文数据 HDU 头解析器，校验 SIMPLE=T、合法 BITPIX (8/16/32/-32/-64)、NAXIS 维度与 END 终止卡。",
+  "domain": "SIMPLE 标记、BITPIX 取值、NAXIS 与 END 卡片共 16 组 FITS HDU 验证。",
+  "mutant": [
+    "    if !core::valid_bitpix(bitpix) {",
+    "    if bitpix == 0 {"
+  ]
+}
