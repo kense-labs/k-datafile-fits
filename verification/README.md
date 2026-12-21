@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `f3d4e550e0dcd0ee09498ccba68aff311f841a75`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `aec534d7c556fc81e4ab270d5a794f39a10ff0f0`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为FITS 天文数据 HDU 头解析器，校验 SIMPLE=T、合法 BITPIX (8/16/32/-32/-64)、NAXIS 维度与 END 终止卡。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 3 个，为假的有 13 个。
 - 输入边界为SIMPLE 标记、BITPIX 取值、NAXIS 与 END 卡片共 16 组 FITS HDU 验证。
